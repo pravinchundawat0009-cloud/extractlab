@@ -3,7 +3,8 @@
 
 *Last updated 13 October 2026 (hardware and scope synced with the current setup) ·
 companion docs: [`README.md`](../README.md) (code layout), [`CLAUDE.md`](../CLAUDE.md) (context and hardware),
-[`BACKLOG.md`](BACKLOG.md) (Agile backlog), [`PROCESS.md`](PROCESS.md) (Agile/SDD/TDD workflow), the research-plan
+[`BACKLOG.md`](BACKLOG.md) (Agile backlog), [`PROCESS.md`](PROCESS.md) (Agile/SDD/TDD workflow), [`des_protocol.md`](des_protocol.md) (solvent/DES preparation),
+the research-plan
 flow diagram (a separate artifact)*
 
 ---

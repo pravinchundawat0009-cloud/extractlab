@@ -11,7 +11,8 @@ hardware parts removed, keeping DCT turbidity monitoring and row-wise gradient b
 Full requirements and reasoning: [`PRD.md`](docs/PRD.md) · working context for development: [`CLAUDE.md`](CLAUDE.md) ·
 Agile backlog: [`BACKLOG.md`](docs/BACKLOG.md) · roadmap/milestones/sprints/stories/sprint-backlog:
 [`docs/developments/`](docs/developments/) · development process (Agile/SDD/TDD): [`PROCESS.md`](docs/PROCESS.md) ·
-dated, verified history: [`CHANGELOG.md`](CHANGELOG.md) · research-plan flow diagram (separate artifact).
+dated, verified history: [`CHANGELOG.md`](CHANGELOG.md) · DES preparation protocol: [`des_protocol.md`](docs/des_protocol.md)
+· research-plan flow diagram (separate artifact).
 
 ```
 extractlab/

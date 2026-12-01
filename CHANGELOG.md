@@ -9,6 +9,22 @@ real recorded data.
 
 ## [Unreleased]
 
+### Solvent (DES) preparation — documentation only
+
+- **2026-12-01** — Added [`docs/des_protocol.md`](docs/des_protocol.md): the β-alanine : citric-acid-monohydrate :
+  water DES used for extraction, worked out at a **20 mL** batch instead of the original 239.24 g (~180–210 mL)
+  batch, to stop consuming HBA/HBD faster than the stock allows.
+  - Original recipe reverse-engineered to a molar ratio: **β-Ala : CA·H₂O : H₂O = 5.563 : 1 : 6.699**
+    (60 : 25 : 15 wt %), i.e. 1 : 0.180 : 1.204 normalised per mol β-alanine.
+  - 20 mL at ρ ≈ 1.20 g/mL → k = 0.10032 → **14.39 g β-alanine, 6.10 g citric acid monohydrate, 3.51 mL water**.
+    Ratio preserved to 3 decimal places; same recipe scales linearly to any volume (§5).
+  - Viscosity levers documented with their cost: water addition (+5 wt % → 1.62 mol H₂O per mol β-Ala) is the
+    only one that keeps the ratio; lowering the β-alanine fraction or swapping the HBD is a *new* formulation.
+  - §8 flags the follow-on work this creates for the rig — interface-polarity inversion, DCT colour/turbidity
+    shift, and a re-calibration of `volume_model.py` before the detected boundary is trusted on DES runs.
+  **Verified:** arithmetic re-derived in Python (moles, wt %, mole ratios, per-mL scale factors, limiting-reagent
+  table); **no code touched** — documentation-only, so the existing pytest/demo results stand.
+
 ### Scope and hardware changes (documentation sync)
 
 - **2026-10-13** — Three real-world changes, confirmed by the advisor/hardware in hand, synced across every doc
